@@ -1,9 +1,11 @@
 Welcome to the MyoWebToolkit wiki!
 
-<h1>Wiki</h1>
 
-I should create a wiki here.
-Any help is appreciated!
+<h1>What is MyoWebToolkit?</h1>
+
+MyoWebToolkit is targeting to researchers that want to experiment with Myo device and various algorithms for reverse engineering the hand movements. It can be used for demos, visualization, remote recording and other.
+
+It differs from existing research solutions because it runs in a Chrome client (web browser) using javascript. It is coded remotely and it is always updated.
 
 <h2>Future work </h2>
 
