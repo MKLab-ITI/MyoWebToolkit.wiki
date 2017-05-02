@@ -1,11 +1,19 @@
 Welcome to the MyoWebToolkit wiki!
-
+![](https://github.com/MKLab-ITI/MyoWebToolkit/blob/master/docs/myo_anatomy.png?raw=true)
 
 <h1>What is MyoWebToolkit?</h1>
 
 MyoWebToolkit is targeting to researchers that want to experiment with Myo device and various algorithms for reverse engineering the hand movements. It can be used for demos, visualization, remote recording and other.
 
 It differs from existing research solutions because it runs in a Chrome client (web browser) using javascript. It is coded remotely and it is always updated.
+
+<h1>Concept</h1>
+
+
+<h1>Muscle intersections</h1>
+
+![](https://github.com/MKLab-ITI/MyoWebToolkit/blob/master/docs/myo_muscles.png?raw=true)
+
 
 <h2>Future work </h2>
 
