@@ -1,4 +1,6 @@
-Welcome to the MyoWebToolkit wiki!
+MyoWebToolkit is a tool for studying the electromyogram of the forearm with respect to the hand movements in order to reverse engineer the whole process, that is to estimate hand movements from the electromyogram. Most of the approaches treat this problem as a traditional pattern recognition problem, i.e. fitting a linear or non-linear classifier to signal features given the annotated output, which however we consider not a true solution due to the lack of a theoretical background to the certain problem and due to the derivation of discrete labels whereas the problem is of analogue nature. Therefore, we have attempted a solution that derives a) 15 muscles activation levels from the electromyogram of Myo device of 8 channels; b) conversion of 15 muscle activation levels to muscle forces; c) application of forces to a bones model in WebGL 3D governent from a physics engine. These 3 pillars constitute the backbone of the problem for real-time emulation of hand movements in an analogue form. The MyoWebToolkit is complete written in Javascript - PHP language to allow emulation in the client side (web browser) using the GPU. A complementary tool for recording myo data is also written in node.js technology that sends from every client data to the server in order to collect a database.
+
+
 ![](https://github.com/MKLab-ITI/MyoWebToolkit/blob/master/docs/myo_anatomy.png?raw=true)
 
 <h1>What is MyoWebToolkit?</h1>
